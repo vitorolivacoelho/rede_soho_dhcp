@@ -136,4 +136,4 @@ interface GigabitEthernet0/0
  
 ## 👤 Autor
  
-**Vitor Oliva Coelho** — estudante de cibersegurança aprendendo na prática.
+**Vitor Oliva Coelho**.
